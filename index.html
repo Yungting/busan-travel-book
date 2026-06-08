@@ -1,0 +1,1674 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>釜山 × 慶州 5 Days — 2026.06.09–06.13</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;500;700&family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1a1a1a;
+  --paper:#fdfaf2;
+  --paper2:#f6efe1;
+  --line:#cdc3b3;
+  --line-soft:#e6dec9;
+  --red:#b8423a;
+  --indigo:#3c4a6b;
+  --tea:#6d7b5a;
+  --mute:#7a6f60;
+  --gold:#a98b4a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{font-family:"Noto Sans TC","Shippori Mincho",sans-serif;color:var(--ink);background:#e9e4d6}
+body{padding:24px 0;}
+.book{display:flex;flex-direction:column;align-items:center;gap:24px}
+.page{
+  width:148mm;height:210mm;
+  background:var(--paper);
+  position:relative;overflow:hidden;
+  box-shadow:0 10px 36px rgba(40,30,15,.18),0 2px 6px rgba(40,30,15,.08);
+  padding:14mm 12mm;
+  display:flex;flex-direction:column;
+}
+.page-num{position:absolute;bottom:8mm;left:0;right:0;text-align:center;font-size:9px;letter-spacing:3px;color:var(--mute);font-family:"Klee One",serif}
+.page-tag{position:absolute;top:8mm;right:12mm;font-size:9px;letter-spacing:4px;color:var(--mute);font-family:"Shippori Mincho",serif;writing-mode:vertical-rl;text-orientation:mixed}
+.brand{position:absolute;top:8mm;left:12mm;font-size:9px;letter-spacing:3px;color:var(--mute);font-family:"Klee One",serif}
+
+/* common atoms */
+h1,h2,h3,h4{font-family:"Noto Serif TC","Shippori Mincho",serif;font-weight:500;letter-spacing:.06em}
+.jp{font-family:"Klee One","Shippori Mincho",serif;color:var(--mute)}
+.serif{font-family:"Noto Serif TC","Shippori Mincho",serif}
+.kr{font-family:"Noto Serif TC",serif;color:var(--mute);letter-spacing:.04em}
+.eyebrow{font-size:10px;letter-spacing:5px;color:var(--red);text-transform:uppercase;font-family:"Klee One",serif}
+.rule{height:1px;background:var(--line);width:100%;margin:6px 0}
+.rule-soft{height:1px;background:var(--line-soft);width:100%;margin:6px 0}
+.tag-red{display:inline-block;background:var(--red);color:#fff;font-size:9px;letter-spacing:2px;padding:2px 8px;border-radius:2px;margin-right:16px}
+.tag-line{display:inline-block;border:1px solid var(--ink);font-size:9px;letter-spacing:2px;padding:2px 8px}
+.qr{width:17mm;height:17mm;border:1px solid var(--line);padding:1mm;background:#fff}
+.placeholder{background:var(--paper2);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:11px;letter-spacing:2px;font-family:"Klee One",serif}
+
+/* ============== COVER ============== */
+.cover{
+  background:
+    radial-gradient(ellipse at 30% 20%,rgba(184,66,58,.06),transparent 60%),
+    linear-gradient(180deg,#fdfaf2 0%,#f6efe1 100%);
+  padding:0;
+}
+.cover-inner{padding:18mm 14mm;display:flex;flex-direction:column;height:100%;position:relative}
+.cover .corner{position:absolute;font-family:"Klee One",serif;font-size:10px;letter-spacing:4px;color:var(--mute)}
+.cover .c-tl{top:10mm;left:14mm}
+.cover .c-tr{top:10mm;right:14mm}
+.cover .c-bl{bottom:10mm;left:14mm}
+.cover .c-br{bottom:10mm;right:14mm}
+.cover h1{font-size:54px;line-height:1.1;letter-spacing:.12em;color:var(--ink);margin-top:60mm}
+.cover h1 .x{display:inline-block;margin:0 12px;color:var(--red);font-family:"Shippori Mincho",serif;transform:translateY(-4px)}
+.cover .sub-kr{margin-top:8mm;font-size:14px;color:var(--mute);letter-spacing:.4em}
+.cover .sub-jp{margin-top:2mm;font-size:11px;color:var(--mute);letter-spacing:.5em;font-family:"Klee One",serif}
+.cover .seal{position:absolute;bottom:32mm;right:14mm;width:22mm;height:22mm;border:2px solid var(--red);color:var(--red);display:flex;align-items:center;justify-content:center;font-family:"Shippori Mincho",serif;font-size:11px;letter-spacing:.15em;line-height:1.4;transform:rotate(-6deg);background:rgba(255,250,240,.6)}
+.cover .ribbon{position:absolute;bottom:14mm;left:14mm;font-family:"Klee One",serif;font-size:11px;letter-spacing:.3em;color:var(--ink)}
+.cover .ribbon b{display:block;font-family:"Noto Serif TC",serif;font-size:18px;letter-spacing:.2em;margin-top:2mm;color:var(--red)}
+
+/* ============== TOC ============== */
+.toc-wrap{display:flex;flex-direction:column;gap:0;margin-top:3mm}
+.toc-row{display:grid;grid-template-columns:30px 1fr auto;align-items:baseline;gap:6px;font-size:10.5px;padding:1.5px 0;border-bottom:1px dotted var(--line-soft)}
+.toc-row .n{font-family:"Klee One",serif;color:var(--red);font-size:9.5px;letter-spacing:1px}
+.toc-row .t{color:var(--ink);letter-spacing:.04em}
+.toc-row .meta{color:var(--mute);font-size:9px;letter-spacing:1.5px;font-family:"Klee One",serif}
+.toc-row .p{color:var(--mute);font-size:9px;font-family:"Klee One",serif;text-align:right}
+
+/* ============== PAGE HEADERS ============== */
+.day-head{display:flex;justify-content:space-between;align-items:flex-end;margin-top:8mm;padding-bottom:6mm;border-bottom:1px solid var(--ink)}
+.day-head .lhs .e{font-family:"Klee One",serif;font-size:10px;letter-spacing:6px;color:var(--mute)}
+.day-head .lhs .big{font-family:"Noto Serif TC",serif;font-size:42px;letter-spacing:.04em;line-height:1;margin-top:2mm}
+.day-head .lhs .big span{color:var(--red);font-size:32px;margin-left:6px}
+.day-head .rhs{text-align:right;color:var(--mute);font-size:10px;letter-spacing:2px;font-family:"Klee One",serif;line-height:1.6}
+.day-head .rhs .date{font-family:"Noto Serif TC",serif;font-size:14px;color:var(--ink);letter-spacing:.1em}
+
+/* ============== TIMELINE ============== */
+.timeline{margin-top:6mm;padding-left:2mm}
+.timeline .tl-row{display:grid;grid-template-columns:42px 14px 1fr;align-items:start;gap:8px;padding:3.5px 0;position:relative}
+
+/* ============== PHOTO COLLAGE (圓形重疊拼貼) ============== */
+.photo-collage{position:relative;height:44mm;margin:4mm 0 2mm 0}
+.photo-collage::before{
+  content:"✦";position:absolute;top:-2mm;left:2mm;
+  color:var(--red);font-family:"Shippori Mincho",serif;
+  font-size:18px;line-height:1;z-index:0;opacity:.55;
+  transform:rotate(8deg);
+}
+.photo-collage::after{
+  content:"";position:absolute;top:34mm;right:6mm;
+  width:4mm;height:4mm;border-radius:50%;
+  background:var(--gold);opacity:.4;z-index:0;
+}
+.photo-collage .ph{position:absolute}
+.photo-collage .ph .pi{
+  width:100%;height:100%;border-radius:50%;overflow:hidden;
+  box-sizing:border-box;
+  background:linear-gradient(135deg,var(--paper2),var(--line-soft));
+  border:3px solid #fff;
+  box-shadow:0 6px 18px rgba(20,15,5,.22),0 1px 4px rgba(20,15,5,.1);
+  position:relative;
+}
+.photo-collage .ph .pi[data-label]::before{
+  content:attr(data-label);position:absolute;inset:0;display:flex;
+  align-items:center;justify-content:center;color:var(--mute);
+  font-family:"Noto Serif TC",serif;font-size:10.5px;letter-spacing:.1em;
+  text-align:center;z-index:0;padding:2mm;line-height:1.3;
+}
+.photo-collage .ph .pi img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  position:relative;z-index:1;
+}
+.photo-collage .ph .cap{display:none}
+/* 圓形重疊位置 — p1 大居中、p2 左下、p3 右下 */
+.photo-collage .ph.p1{width:40mm;height:40mm;top:0;left:36mm;z-index:2}
+.photo-collage .ph.p2{width:32mm;height:32mm;top:10mm;left:6mm;z-index:3}
+.photo-collage .ph.p3{width:30mm;height:30mm;top:13mm;left:80mm;z-index:1}
+/* 非圓形變體 — 不規則 blob 形狀（每一頁可用 .blob class 切換）*/
+.photo-collage.blob .ph .pi{border-radius:50% 40% 55% 45% / 45% 55% 40% 60%}
+.photo-collage.blob .ph.p2 .pi{border-radius:42% 58% 48% 52% / 52% 48% 58% 42%}
+.photo-collage.blob .ph.p3 .pi{border-radius:55% 45% 52% 48% / 48% 52% 45% 55%}
+
+/* ============== PHOTO MINI ROW (一條小圖排) ============== */
+.photo-mini-row{display:flex;gap:5mm;margin:3mm 0;align-items:center;justify-content:center;padding:2mm 0}
+.photo-mini-row .ph-mini{flex:1;max-width:38mm;height:30mm;overflow:hidden;box-sizing:border-box;border:3px solid #fff;box-shadow:0 4px 14px rgba(20,15,5,.18);background:linear-gradient(135deg,var(--paper2),var(--line-soft));position:relative}
+.photo-mini-row .ph-mini[data-label]::before{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mute);font-family:"Noto Serif TC",serif;font-size:9.5px;letter-spacing:.1em;text-align:center;padding:1mm;line-height:1.3;z-index:0}
+.photo-mini-row .ph-mini img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.photo-mini-row .ph-mini:nth-child(1){border-radius:55% 45% 50% 50% / 50% 55% 45% 50%;transform:rotate(-2.5deg)}
+.photo-mini-row .ph-mini:nth-child(2){border-radius:50% 50% 55% 45% / 45% 50% 50% 55%;transform:rotate(1.5deg);z-index:2}
+.photo-mini-row .ph-mini:nth-child(3){border-radius:45% 55% 50% 50% / 50% 45% 55% 50%;transform:rotate(-1deg)}
+
+/* ============== PHOTO FEATURE (一大一小．小圓在大圖左下) ============== */
+.photo-feature{position:relative;height:57mm;margin-top: -20mm;}
+.photo-feature .big{position:absolute;right:3mm;top:0;width:64mm;height:60mm;overflow:hidden;box-sizing:border-box;border:3px solid #fff;box-shadow:0 4px 16px rgba(20,15,5,.2);background:linear-gradient(135deg,var(--paper2),var(--line-soft));border-radius:50%;z-index:1}
+.photo-feature .small{position:absolute;right:0mm;top:-22mm;width:30mm;height:30mm;overflow:hidden;box-sizing:border-box;border:3px solid #fff;box-shadow:0 5px 14px rgba(20,15,5,.25);background:linear-gradient(135deg,var(--paper2),var(--line-soft));border-radius:50%;transform:rotate(-3deg);z-index:2}
+.photo-feature .big[data-label]::before,
+.photo-feature .small[data-label]::before{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--mute);font-family:"Noto Serif TC",serif;font-size:11px;letter-spacing:.1em;text-align:center;padding:2mm;line-height:1.3;z-index:0}
+.photo-feature .big img,.photo-feature .small img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+
+/* ============== HERO PHOTO (取代漸層) ============== */
+.hero-photo{height:78mm;width:100%;overflow:hidden;background:linear-gradient(135deg,#5a4e42,#2f2620);position:relative;margin:0}
+.hero-photo[data-label]::before{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:rgba(253,250,242,.45);font-family:"Noto Serif TC",serif;font-size:18px;letter-spacing:.18em;z-index:0;text-align:center;padding:4mm}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.hero-photo .stripe{position:absolute;left:8mm;bottom:5mm;background:rgba(255,250,240,.92);padding:4px 14px;font-family:"Klee One",serif;font-size:10px;letter-spacing:3px;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:2}
+.check{font-size:12px;line-height:2.2;letter-spacing:.05em;color:var(--ink)}
+.check.disabled{color:var(--mute)}
+.timeline .tl-row .time{font-family:"Klee One",serif;font-size:11px;color:var(--red);letter-spacing:1px;padding-top:1px}
+.timeline .tl-row .dot{position:relative;width:14px;height:100%;display:flex;justify-content:center}
+.timeline .tl-row .dot::before{content:"";position:absolute;top:7px;width:7px;height:7px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 2px var(--paper)}
+.timeline .tl-row .dot::after{content:"";position:absolute;top:14px;bottom:-5px;width:1px;background:var(--line)}
+.timeline .tl-row:last-child .dot::after{display:none}
+.timeline .tl-row .what{font-size:12px;line-height:1.55}
+.timeline .tl-row .what .where{color:var(--ink);font-weight:500}
+.timeline .tl-row .what .desc{color:var(--mute);font-size:10.5px;display:block;margin-top:1px}
+
+/* ============== HERO IMG + SITE LAYOUT ============== */
+.hero{height:78mm;width:100%;overflow:hidden;background:var(--paper2);position:relative;margin:-14mm -12mm 0 -12mm;width:calc(100% + 24mm)}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .stripe{position:absolute;left:8mm;bottom:6mm;background:var(--paper);padding:4px 12px;font-family:"Klee One",serif;font-size:10px;letter-spacing:3px;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.site-top{display:flex;justify-content:space-between;align-items:flex-start;margin-top:4mm}
+.site-top .eyebrow-day{font-family:"Klee One",serif;font-size:10px;letter-spacing:4px;color:var(--mute)}
+.site-name{font-family:"Noto Serif TC",serif;font-size:36px;letter-spacing:.18em;line-height:1.05;margin-top:1mm}
+.site-name-en{font-family:"Shippori Mincho",serif;font-size:13px;letter-spacing:.25em;color:var(--mute);margin-top:1mm}
+.site-name-kr{font-family:"Noto Serif TC",serif;font-size:11px;letter-spacing:.18em;color:var(--mute);margin-top:1mm}
+.section-rule{display:flex;align-items:center;gap:6px;margin:5mm 0 2mm 0}
+.section-rule .label{font-family:"Klee One",serif;font-size:10px;letter-spacing:5px;color:var(--red);white-space:nowrap}
+.section-rule .line{flex:1;height:1px;background:var(--line)}
+.body-txt{font-size:11px;line-height:1.85;color:#2a2520;text-align:justify}
+.body-txt p+p{margin-top:4px}
+.bullets{margin-top:3mm;margin-bottom:3mm;display:flex;flex-direction:column;gap:3px}
+.bullets .b{display:grid;grid-template-columns:24px 1fr;align-items:start;gap:8px;font-size:11px;line-height:1.55}
+.bullets .b .n{font-family:"Klee One",serif;color:var(--red);font-size:11px;padding-top:1px}
+.bullets .b .t b{font-weight:500}
+.bullets .b .t span{color:var(--mute);font-size:10px;display:block;margin-top:1px}
+.info-card{margin-top:auto;padding-top:3mm;border-top:1px solid var(--ink)}
+.info-card .meta{font-size:10px;line-height:1.7;color:var(--mute)}
+.info-card .meta b{color:var(--ink);font-family:"Noto Serif TC",serif;letter-spacing:.05em;display:block;margin-bottom:1mm;font-size:11px}
+.info-card .meta .row{margin-bottom:2px;display:flex;flex-wrap:wrap;gap:2px 8px}
+.info-card .meta .row .k{display:inline-block;width:36px;color:var(--mute)}
+.site-top .qr{flex-shrink:0}
+.site-top .tag-stack{display:flex;flex-direction:column;align-items:flex-end;gap:2mm;flex-shrink:0}
+
+/* ============== PREP / LIST PAGES ============== */
+.section-title{display:flex;align-items:flex-end;justify-content:space-between;margin-top:6mm;padding-bottom:3mm;border-bottom:1px solid var(--ink)}
+.section-title .l .e{font-family:"Klee One",serif;font-size:10px;letter-spacing:6px;color:var(--red)}
+.section-title .l .b{font-family:"Noto Serif TC",serif;font-size:30px;letter-spacing:.1em;margin-top:1mm}
+.section-title .r{font-family:"Klee One",serif;font-size:10px;letter-spacing:3px;color:var(--mute);text-align:right;line-height:1.6}
+
+.card{border:1px solid var(--line-soft);padding:4mm;border-radius:1px;background:#fffdf6}
+.card-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2mm}
+.card-h .t{font-family:"Noto Serif TC",serif;font-size:14px;letter-spacing:.08em}
+.card-h .e{font-family:"Klee One",serif;font-size:9px;letter-spacing:3px;color:var(--mute)}
+.card .row{font-size:10.5px;line-height:1.7;color:#2a2520}
+.card .row .k{display:inline-block;width:54px;color:var(--mute);font-size:10px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:4mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm;margin-top:4mm}
+
+.pill{display:inline-block;font-size:9px;border:1px solid var(--ink);padding:2px 8px;letter-spacing:2px;margin-right:3px}
+.note{margin-top:3mm;padding:3mm;background:var(--paper2);font-size:10.5px;line-height:1.7;border-left:2px solid var(--red)}
+
+/* ============== FOOD CARDS ============== */
+.food-row{display:grid;grid-template-columns:1fr 15mm;gap:3mm;padding:2.2mm 0;border-bottom:1px dotted var(--line-soft)}
+.food-row .name{font-family:"Noto Serif TC",serif;font-size:11.5px;letter-spacing:.05em;line-height:1.25}
+.food-row .kr{font-size:8.5px;color:var(--mute);margin-top:0.5mm;letter-spacing:.08em;line-height:1.3}
+.food-row .desc{font-size:9.5px;line-height:1.5;color:#2a2520;margin-top:1mm}
+.food-row .meta{font-size:8px;color:var(--mute);margin-top:1mm;letter-spacing:1px;line-height:1.3}
+.food-row .qr-box{display:flex;flex-direction:column;align-items:end;gap:2px}
+.food-row .qr-box .hint{font-size:8px;color:var(--mute);letter-spacing:2px;font-family:"Klee One",serif}
+
+/* ============== ENVELOPE / BACK ============== */
+.back{background:linear-gradient(180deg,#fdfaf2 0%,#f0e7d2 100%);padding:0;align-items:center;justify-content:center;text-align:center}
+.back-inner{padding:18mm;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:5mm;position:relative}
+.back .stamp{width:28mm;height:36mm;border:1px dashed var(--mute);padding:2mm;font-family:"Klee One",serif;font-size:9px;color:var(--mute);letter-spacing:2px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.6;background:rgba(255,255,255,.4)}
+
+/* ============== BACK V2 (美化封底) ============== */
+.back-v2{
+  padding:0;
+  background:
+    radial-gradient(ellipse at 20% 10%,rgba(184,66,58,.05),transparent 50%),
+    radial-gradient(ellipse at 80% 90%,rgba(169,139,74,.06),transparent 50%),
+    linear-gradient(170deg,#fdfaf2 0%,#f4ecd4 50%,#e8dcc0 100%);
+  position:relative;
+  overflow:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+}
+.back-frame{
+  position:absolute;
+  inset:8mm;
+  border:1px solid rgba(58,42,30,.25);
+  pointer-events:none;
+}
+.back-frame::before{
+  content:"";position:absolute;inset:1.5mm;border:1px solid rgba(184,66,58,.4);
+}
+.back-corner{
+  position:absolute;color:var(--red);font-size:14px;line-height:1;font-family:"Shippori Mincho",serif;
+}
+.back-corner.tl{top:6mm;left:6mm}
+.back-corner.tr{top:6mm;right:6mm}
+.back-corner.bl{bottom:6mm;left:6mm}
+.back-corner.br{bottom:6mm;right:6mm}
+
+.back-top-mark{
+  margin-top:14mm;
+  display:flex;align-items:center;gap:8px;
+  font-family:"Klee One",serif;font-size:10px;letter-spacing:4px;color:var(--mute);
+  z-index:2;
+}
+.back-top-mark .line-deco{width:14mm;height:1px;background:var(--mute);opacity:.5}
+
+.back-hero{
+  margin-top:0;
+  display:flex;flex-direction:column;align-items:center;
+  z-index:2;
+}
+.back-title-cn{
+  font-family:"Noto Serif TC","Shippori Mincho",serif;
+  font-size:44px;letter-spacing:.05em;color:var(--ink);line-height:1;font-weight:500;
+}
+.back-x{
+  font-family:"Shippori Mincho",serif;
+  font-size:20px;color:var(--red);margin:3px 0;font-weight:400;
+}
+.back-title-jp{
+  margin-top:4mm;
+  font-family:"Klee One",serif;font-size:10.5px;letter-spacing:.4em;color:var(--mute);
+}
+
+.back-list{
+  margin-top:7mm;
+  display:flex;flex-direction:column;align-items:center;gap:2mm;
+  z-index:2;
+}
+.back-item{
+  display:grid;grid-template-columns:8mm 1fr;gap:6mm;align-items:center;
+  width:50mm;
+}
+.back-item .bi-n{
+  font-family:"Shippori Mincho",serif;color:var(--red);font-size:12px;text-align:center;
+  border:1px solid var(--red);width:7mm;height:7mm;line-height:6.5mm;border-radius:50%;
+}
+.back-item .bi-t{
+  font-family:"Noto Serif TC",serif;font-size:14px;letter-spacing:.15em;color:var(--ink);
+}
+
+.back-seal-wrap{
+  margin-top:7mm;display:flex;justify-content:center;z-index:2;
+}
+.back-seal-round{
+  width:24mm;height:24mm;border-radius:50%;
+  border:1.5px solid var(--red);
+  background:rgba(184,66,58,.08);
+  color:var(--red);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:"Shippori Mincho",serif;
+  transform:rotate(-4deg);
+  position:relative;
+}
+.back-seal-round::before{
+  content:"";position:absolute;inset:1mm;border:1px solid rgba(184,66,58,.4);border-radius:50%;
+}
+.back-seal-round .bs-top{font-size:11px;letter-spacing:.05em;line-height:1;margin-top:1mm}
+.back-seal-round .bs-mid{font-size:7px;line-height:1.15;margin:0.5mm 0;letter-spacing:.05em;font-family:"Klee One",serif}
+.back-seal-round .bs-bottom{font-size:6px;line-height:1.2;letter-spacing:.1em;font-family:"Klee One",serif}
+
+.back-farewell{
+  margin-top:8mm;
+  display:flex;flex-direction:column;align-items:center;gap:1.5mm;
+  z-index:2;
+}
+.back-farewell .bf-kr{font-family:"Noto Serif TC",serif;font-size:14px;letter-spacing:.5em;color:var(--ink)}
+.back-farewell .bf-jp{font-family:"Klee One",serif;font-size:9.5px;letter-spacing:.3em;color:var(--mute)}
+.back-farewell .bf-en{font-family:"Klee One",serif;font-size:9px;letter-spacing:.3em;color:var(--mute);margin-top:1mm}
+
+.back-credit{
+  position:absolute;bottom:13mm;left:0;right:0;
+  text-align:center;
+  font-family:"Klee One",serif;font-size:8px;letter-spacing:2px;color:var(--mute);
+  z-index:2;
+}
+
+/* ============== MAP-LIKE PAGES ============== */
+.map-frame{flex:1;display:flex;align-items:center;justify-content:center;background:var(--paper2);border:1px solid var(--line-soft);margin-top:4mm;position:relative}
+.map-frame img{max-width:100%;max-height:100%;object-fit:contain}
+.map-pin{position:absolute;background:var(--red);color:#fff;font-size:9px;padding:2px 6px;border-radius:10px;font-family:"Klee One",serif;letter-spacing:1px}
+
+/* ============== BIG IMG WITH CAPTION ============== */
+.big-img{flex:1;background:var(--paper2);overflow:hidden;border:1px solid var(--line-soft);display:flex;align-items:center;justify-content:center;margin-top:4mm}
+.big-img img{width:100%;height:100%;object-fit:cover;display:block}
+.cap{font-size:10px;color:var(--mute);letter-spacing:2px;margin-top:2mm;font-family:"Klee One",serif}
+
+/* ============== L.POINT ============== */
+.lpoint-box{margin-top:5mm;padding:5mm;background:#fffdf6;border:1px solid var(--ink);text-align:center}
+.lpoint-box .ttl{font-family:"Noto Serif TC",serif;font-size:13px;letter-spacing:.2em;margin-bottom:3mm;color:var(--ink)}
+.lpoint-box .num{font-family:"Klee One",serif;font-size:18px;letter-spacing:.2em;margin-top:3mm;color:var(--ink)}
+.lpoint-box img{max-width:60mm;background:#fff}
+.lpoint-box .sub{font-size:9px;color:var(--mute);margin-top:2mm;letter-spacing:2px}
+
+/* ============== PRINT ============== */
+@page{size:A5 portrait;margin:0}
+@media print{
+  html,body{background:#fff}
+  body{padding:0}
+  .book{gap:0}
+  .page{box-shadow:none;margin:0;page-break-after:always;break-after:page}
+}
+</style>
+</head>
+<body>
+<div class="book">
+
+<!-- ============================================== -->
+<!-- PAGE 01 — COVER -->
+<!-- ============================================== -->
+<article class="page cover">
+  <div class="cover-inner">
+    <span class="corner c-tl">釜山ㆍ慶州 ／ 2026</span>
+    <span class="corner c-tr">胖胖生日歐妞妞</span>
+    <h1><span class="serif">釜 山</span><span class="x">×</span><span class="serif">慶 州</span></h1>
+    <div class="sub-kr">부 산 · 경 주</div>
+    <div class="seal">海 港<br>千 年<br>之 旅</div>
+    <div class="ribbon">2026.06.09 — 06.13<br><b>FIVE DAYS / 5 日</b></div>
+  </div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 02 — TOC -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">釜山 × 慶州</span>
+  <span class="page-tag">目 次</span>
+  <div class="section-title" style="margin-top:6mm">
+    <div class="l">
+      <div class="e">CONTENTS</div>
+      <div class="b">目 次</div>
+    </div>
+    <div class="r">二 六 頁</div>
+  </div>
+  <div class="toc-wrap">
+    <div class="toc-row"><span class="n">01</span><span class="t">行前準備</span><span class="p">03</span></div>
+    <div class="toc-row"><span class="n">02</span><span class="t">釜山街區地圖</span><span class="p">04</span></div>
+    <div class="toc-row"><span class="n">03</span><span class="t">DAY 1 — 抵達.西面</span><span class="p">05</span></div>
+    <div class="toc-row"><span class="n">04</span><span class="t">西面豬肉湯飯</span><span class="p">06</span></div>
+    <div class="toc-row"><span class="n">05</span><span class="t">DAY 2 — 西部釜山</span><span class="p">07</span></div>
+    <div class="toc-row"><span class="n">06</span><span class="t">富平罐頭市場.國際市場</span><span class="p">08</span></div>
+    <div class="toc-row"><span class="n">07</span><span class="t">甘川洞文化村★</span><span class="p">09</span></div>
+    <div class="toc-row"><span class="n">08</span><span class="t">白淺灘文化村★</span><span class="p">10</span></div>
+    <div class="toc-row"><span class="n">09</span><span class="t">樂天百貨西面店</span><span class="p">11</span></div>
+    <div class="toc-row"><span class="n">10</span><span class="t">DAY 3 — 海雲台一日</span><span class="p">12</span></div>
+    <div class="toc-row"><span class="n">11</span><span class="t">海東龍宮寺★</span><span class="p">13</span></div>
+    <div class="toc-row"><span class="n">12</span><span class="t">海岸列車.青沙浦</span><span class="p">14</span></div>
+    <div class="toc-row"><span class="n">13</span><span class="t">天空膠囊列車</span><span class="p">15</span></div>
+    <div class="toc-row"><span class="n">14</span><span class="t">DAY 4 — 慶州古都</span><span class="p">16</span></div>
+    <div class="toc-row"><span class="n">15</span><span class="t">瞻星台★</span><span class="p">17</span></div>
+    <div class="toc-row"><span class="n">16</span><span class="t">大陵苑 / 天馬塚★</span><span class="p">18</span></div>
+    <div class="toc-row"><span class="n">17</span><span class="t">月精橋 / 東宮月池★</span><span class="p">19</span></div>
+    <div class="toc-row"><span class="n">18</span><span class="t">皇理團路.慶州小吃</span><span class="p">20</span></div>
+    <div class="toc-row"><span class="n">19</span><span class="t">DAY 5 — 佛國寺與返程</span><span class="p">21</span></div>
+    <div class="toc-row"><span class="n">20</span><span class="t">佛國寺★</span><span class="p">22</span></div>
+    <div class="toc-row"><span class="n">21</span><span class="t">石窟庵★</span><span class="p">23</span></div>
+    <div class="toc-row"><span class="n">22</span><span class="t">退稅攻略</span><span class="p">24</span></div>
+    <div class="toc-row"><span class="n">23</span><span class="t">釜山慶州美食總覽</span><span class="p">25</span></div>
+    <div class="toc-row"><span class="n">24</span><span class="t">韓文應急會話</span><span class="p">26</span></div>
+  </div>
+  <div class="page-num">— 02 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 03 — 行前準備 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">PREP / 行前</span>
+  <span class="page-tag">行前準備</span>
+  <div class="section-title">
+    <div class="l"><div class="e">BEFORE YOU GO</div><div class="b">行 前 準 備</div></div>
+    <div class="r">PACKING<br>CHECKLIST</div>
+  </div>
+
+  <div class="card" style="margin-top:5mm">
+    <div class="card-h"><span class="t">✈ 航 班 資 訊</span><span class="e">FLIGHT</span></div>
+    <div class="row"><span class="k">去程</span><b>IT606</b>　6/9（二）　16:40 TPE → 19:55 PUS</div>
+    <div class="row"><span class="k">回程</span><b>IT607</b>　6/13（六）　20:45 PUS → 22:10 TPE</div>
+    <div class="row"><span class="k">劃位</span>起飛前 24 小時可線上 Check-in</div>
+  </div>
+
+  <div class="section-rule"><span class="label">— 要 帶 的 物 品 ／ PACKING —</span><span class="line"></span></div>
+
+  <div class="grid2" style="margin-top:3mm">
+    <div>
+      <div class="check">☐　<b>護照、入境申請</b>　／ 影本備份</div>
+      <div class="check">☐　<b>錢</b>　／ 信用卡</div>
+      <div class="check">☐　<b>衣物</b></div>
+      <div class="check">☐　<b>盥洗用品</b></div>
+      <div class="check">☐　<b>拖鞋</b></div>
+    </div>
+    <div>
+      <div class="check">☐　<b>雨傘</b></div>
+      <div class="check">☐　<b>充電器、行動電源</b></div>
+      <div class="check">☐　<b>墨鏡</b></div>
+      <div class="check">☐　<b>藥物</b></div>
+      <div style="margin-left:20px;font-size:10.5px;color:var(--mute);line-height:1.85;margin-top:1mm">
+        　暈車藥　ㆍ　胃藥<br>
+        　感冒藥　ㆍ　維他命 C ／ B 群
+      </div>
+    </div>
+  </div>
+
+  <div class="section-rule"><span class="label">— 行 動 電 源 規 範 ／ POWER BANK —</span><span class="line"></span></div>
+
+  <div style="margin-top:3mm;display:grid;grid-template-columns:1fr 1px 1fr;gap:5mm">
+    <div>
+      <div style="display:flex;align-items:center;gap:6px;margin-bottom:2.5mm">
+        <span style="background:#1a1a1a;color:#fff;font-family:'Klee One',serif;font-size:9px;letter-spacing:2px;padding:2px 8px">TIGERAIR</span>
+        <span style="font-family:'Noto Serif TC',serif;font-size:12.5px;letter-spacing:.1em;color:var(--ink)">虎　航</span>
+      </div>
+      <div style="font-size:10px;line-height:1.75;color:#2a2520">
+        <div><b>必須隨身攜帶</b>，不可託運</div>
+        <div style="margin-top:1.5mm;display:grid;grid-template-columns:18mm 1fr;gap:3px 4px">
+          <span style="color:var(--red);font-size:9px;letter-spacing:1px">100Wh↓</span><span>不限數量</span>
+          <span style="color:var(--red);font-size:9px;letter-spacing:1px">100–160</span><span>須地勤同意．最多 2 顆</span>
+          <span style="color:var(--red);font-size:9px;letter-spacing:1px">160Wh↑</span><span>禁止攜帶</span>
+        </div>
+        <div style="color:var(--mute);font-size:9px;margin-top:2mm;font-style:italic">＊一般 10000mAh ≈ 37Wh，安全範圍</div>
+      </div>
+    </div>
+    <div style="background:var(--line-soft)"></div>
+    <div>
+      <div style="display:flex;align-items:center;gap:6px;margin-bottom:2.5mm">
+        <span style="background:#1a1a1a;color:#fff;font-family:'Klee One',serif;font-size:9px;letter-spacing:2px;padding:2px 8px">KOREA 2025+</span>
+        <span style="font-family:'Noto Serif TC',serif;font-size:12.5px;letter-spacing:.1em;color:var(--ink)">韓國新規</span>
+      </div>
+      <div style="font-size:10px;line-height:1.75;color:#2a2520">
+        <div><b>必須隨身保管</b>，不可放頭頂置物櫃</div>
+        <div style="margin-top:1.5mm">
+          ．不可托運<br>
+          ．每人至多 5 顆<br>
+          ．登機後放腳下／前置物網
+        </div>
+        <div style="color:var(--red);font-size:9px;margin-top:2mm;font-style:italic">＊Air Busan 火災事件後新規定</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>💡 出發前小提醒</b>　入境線上申請（起飛 72 小時內）．Naver Map／Papago 翻譯 App 下載．eSIM 準備好．還有你出去玩的態度 🙂
+  </div>
+
+  <div class="page-num">— 03 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 04 — 釜山街區地圖 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">MAP / 釜山</span>
+  <span class="page-tag">釜山地圖</span>
+  <div class="section-title">
+    <div class="l"><div class="e">BUSAN OVERVIEW</div><div class="b">釜 山 ／ 부 산</div></div>
+    <div class="r">主 要 街 區<br>四 大 散 步</div>
+  </div>
+
+  <div style="margin:3mm auto 0 auto;width:110mm">
+    <img src="images/釜山住宿地圖.jpg" alt="釜山住宿地圖" style="width:100%;height:auto;display:block">
+  </div>
+
+  <div style="margin-top:6mm;display:grid;grid-template-columns:1fr 1fr;gap:3mm 5mm">
+    <div style="font-size:9px;line-height:1.6;color:#2a2520">
+      <div style="font-family:'Noto Serif TC',serif;font-size:11px;letter-spacing:.08em;margin-bottom:1mm;color:var(--ink)"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#7bb866;vertical-align:-1px;margin-right:5px"></span>西面 서면</div>
+      釜山地鐵 1+2 號線交會的最大轉乘樞紐。1970s 從工業區轉型為商業心臟，1980s 樂天百貨總店進駐後，成為釜山經濟起飛的象徵。<br>
+      <span style="color:var(--red)">必訪</span>　樂天總店．西面地下街．田家小吃巷．豬肉湯飯街
+    </div>
+    <div style="font-size:9px;line-height:1.6;color:#2a2520">
+      <div style="font-family:'Noto Serif TC',serif;font-size:11px;letter-spacing:.08em;margin-bottom:1mm;color:var(--ink)"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#a98ed0;vertical-align:-1px;margin-right:5px"></span>廣安里 광안리</div>
+      原本只是小漁村，2003 年 7.4km 廣安大橋通車後翻身為觀光地標。每月舉行無人機表演，海邊咖啡、夜市、酒吧街林立，海景民宿密集。<br>
+      <span style="color:var(--red)">必訪</span>　廣安大橋夜景．每月無人機秀．海邊咖啡街
+    </div>
+    <div style="font-size:9px;line-height:1.6;color:#2a2520">
+      <div style="font-family:'Noto Serif TC',serif;font-size:11px;letter-spacing:.08em;margin-bottom:1mm;color:var(--ink)"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#f0a76a;vertical-align:-1px;margin-right:5px"></span>南浦／中區 남포</div>
+      1950 韓戰時北方難民南逃至釜山港、在此擺攤求生，是釜山最早的商業中心，也是電影《國際市場》的取景地，老釜山靈魂濃縮於此。<br>
+      <span style="color:var(--red)">必訪</span>　札嘎其魚市場．國際／富平市場．BIFF 廣場．釜山塔
+    </div>
+    <div style="font-size:9px;line-height:1.6;color:#2a2520">
+      <div style="font-family:'Noto Serif TC',serif;font-size:11px;letter-spacing:.08em;margin-bottom:1mm;color:var(--ink)"><span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:#7ab4d4;vertical-align:-1px;margin-right:5px"></span>海雲台 해운대</div>
+      1965 年正式開放，全韓最早觀光區之一，海雲台沙灘號稱韓國第一海灘。2009 年 Centum City 落成，成為金氏世界紀錄最大百貨。<br>
+      <span style="color:var(--red)">必訪</span>　海雲台沙灘．海岸列車．Skyline Luge．Centum City
+    </div>
+  </div>
+
+  <div style="margin-top:8mm;font-size:9.5px;line-height:1.6;color:#2a2520">
+    <b>移動動線</b>　西面 ↔ 南浦 ↔ 札嘎其 15 分 ・ 西面 ↔ 海雲台 35 分 ・ 甘川→白淺灘 必搭計程車約 15 分
+  </div>
+
+  <div class="page-num">— 04 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 05 — DAY 1 概覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY ONE</span>
+  <span class="page-tag">釜山到了</span>
+  <div class="day-head">
+    <div class="lhs">
+      <div class="e">D A Y　0 1</div>
+      <div class="big">抵達<span>釜山</span></div>
+    </div>
+    <div class="rhs">
+      <div class="date">2026 / 06 / 09</div>
+      <div>화 요 일　·　星 期 二</div>
+      <div style="margin-top:1mm">SEOMYEON</div>
+    </div>
+  </div>
+
+  <div class="photo-collage">
+    <div class="ph p1"><div class="pi" data-label="釜山金海機場"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gimhae_International_Airport.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">GIMHAE</div></div>
+    <div class="ph p2"><div class="pi" data-label="Queens Hotel"><img src="images/Queens_Hotel_Seomyeon.png" alt="Queens Hotel Seomyeon" onerror="this.style.opacity=0"></div><div class="cap">QUEENS HOTEL</div></div>
+    <div class="ph p3"><div class="pi" data-label="豬肉湯飯"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Dwaeji-gukbap.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">DWAEJI GUKBAP</div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-row"><span class="time">16:40</span><span class="dot"></span><span class="what"><span class="where">【 虎航 IT606 】桃園機場 出發</span><span class="desc">起飛前 24h 線上 Check-in．Gate 確認．上機前先吃點東西</span></span></div>
+    <div class="tl-row"><span class="time">19:55</span><span class="dot"></span><span class="what"><span class="where">抵達 釜山金海機場</span><span class="desc">入境 → 領行李</span></span></div>
+    <div class="tl-row"><span class="time">21:00</span><span class="dot"></span><span class="what"><span class="where">計程車 → 西面</span><span class="desc">約 18,000 KRW．推薦 Uber<br>搭計程車則在 Gate 3-5 之間等車，選白/銀車較平價</span></span></div>
+    <div class="tl-row"><span class="time">21:30</span><span class="dot"></span><span class="what"><span class="where">【 Queens Hotel Seomyeon 】 Check-in</span><span class="desc">地址：부산 부산진구 부전로 56 (부전동)</span></span></div>
+    <div class="tl-row"><span class="time">22:30</span><span class="dot"></span><span class="what"><span class="where">深夜豬肉湯飯</span><span class="desc">秀英本家 ／ 松亭 3 代　24 小時營業</span></span></div>
+    <div class="tl-row"><span class="time">24:00</span><span class="dot"></span><span class="what"><span class="where">回飯店休息</span><span class="desc">明日 08:00 出發　穿好走的鞋</span></span></div>
+  </div>
+
+  <div class="note">
+    <b>⚠ 今日提醒</b>　護照、現金帶好 · 機場先吃東西 · 便利商店買 T-money 卡 & 儲值 · 回飯店切換 WiFi 
+  </div>
+
+  <div class="page-num">— 05 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 06 — 西面豬肉湯飯 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 1 · 西面</span>
+
+  <div class="site-top">
+    <div>
+      <div class="eyebrow-day">DAY 01 ／ NIGHT FOOD</div>
+      <div class="site-name">豬 肉 湯 飯</div>
+      <div class="site-name-kr">돼지국밥 · 釜山的靈魂</div>
+    </div>
+    <div class="tag-stack">
+      <span class="tag-red">24 hr</span>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fnaver.me%2FF3TXDopz" alt="Naver Map QR">
+    </div>
+  </div>
+
+  <div class="section-rule"><span class="label">— S T O R Y —</span><span class="line"></span></div>
+  <div class="body-txt">
+    <p>豬肉湯飯（돼지국밥）是釜山獨有的鄉土料理。1950 年韓戰後，從北方逃難南下的人們在物資匱乏的釜山港，用美軍配給的豬骨熬出乳白色濃湯，加入米飯與豬肉，演變成這碗撫慰人心的湯飯。</p>
+    <p>奶白湯頭以豬骨慢火熬煮數小時，肉片切薄鋪在飯上，桌邊放著蝦醬（새우젓）、辣椒醬、韭菜段，自己調味。一碗下肚滿身大汗，是釜山人凌晨收工的安慰。</p>
+  </div>
+
+  <div class="section-rule"><span class="label">— 推 薦 店 家 —</span><span class="line"></span></div>
+  <div class="bullets">
+    <div class="b"><span class="n">01</span><span class="t"><b>秀英本家</b><span>24 hr · 老字號清湯派 · 西面店是總店</span></span></div>
+    <div class="b"><span class="n">02</span><span class="t"><b>松亭 3 代豬肉湯飯</b><span>24 hr · 三代傳承 · 米其林必比登</span></span></div>
+  </div>
+
+  <div class="section-rule"><span class="label">— 推 薦 吃 法 —</span><span class="line"></span></div>
+  <div class="bullets" style="font-size:10px">
+    <div class="b"><span class="n">①</span><span class="t">先喝一口原湯．感受豬骨清甜</span></div>
+    <div class="b"><span class="n">②</span><span class="t">加蝦醬（새우젓）調鹹．韓國人的鹽分密碼</span></div>
+    <div class="b"><span class="n">③</span><span class="t">韭菜＋辣椒醬翻拌．提味去腥</span></div>
+    <div class="b"><span class="n">④</span><span class="t">配泡菜＋白蘿蔔解膩．燒酒最對味</span></div>
+  </div>
+
+  <div class="photo-feature">
+    <div class="big" data-label="豬肉湯飯"><img src="images/豬肉湯飯.png" alt="豬肉湯飯" onerror="this.style.opacity=0"></div>
+    <div class="small" data-label="蝦醬"><img src="images/蝦醬.png" alt="蝦醬" onerror="this.style.opacity=0"></div>
+  </div>
+
+  <div class="info-card">
+    <div class="meta">
+      <b>店家資訊 ／ INFO</b>
+      <div class="row"><span class="k">推薦</span>松亭 3 代豬肉湯飯　西面店</div>
+      <div class="row"><span class="k">營業</span>24 小時　·　湯飯 ₩ 9,000 / 碗</div>
+      <div class="row"><span class="k">小貼</span>桌邊蝦醬不要客氣，是靈魂</div>
+    </div>
+  </div>
+
+  <div class="page-num">— 06 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 07 — DAY 2 概覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY TWO</span>
+  <span class="page-tag">胖胖生日</span>
+  <div class="day-head">
+    <div class="lhs">
+      <div class="e">D A Y　0 2</div>
+      <div class="big">西部<span>南浦洞</span></div>
+    </div>
+    <div class="rhs">
+      <div style="font-size:20px;line-height:1;margin-bottom:2mm">👑</div>
+      <div class="date">2026 / 06 / 10</div>
+      <div>수 요 일　·　星 期 三</div>
+      <div style="margin-top:1mm">SOUTH / GAMCHEON</div>
+    </div>
+  </div>
+
+  <div class="photo-collage blob">
+    <div class="ph p1"><div class="pi" data-label="甘川洞文化村"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">GAMCHEON</div></div>
+    <div class="ph p2"><div class="pi" data-label="白淺灘 海岸"><img src="images/白淺灘.png" alt="" onerror="this.style.opacity=0"></div><div class="cap">HUINNYEOUL</div></div>
+    <div class="ph p3"><div class="pi" data-label="國際市場"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gukje_Market.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">GUKJE MARKET</div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-row"><span class="time">08:00</span><span class="dot"></span><span class="what"><span class="where">Check-out 西面旅館 → 寄行李</span><span class="desc">大型行李在 Hotel 暫存</span></span></div>
+    <div class="tl-row"><span class="time">09:00</span><span class="dot"></span><span class="what"><span class="where">早餐．富平罐頭市場</span><span class="desc">깡돼후 酥炸豬排 / 양산집 血腸湯</span></span></div>
+    <div class="tl-row"><span class="time">11:00</span><span class="dot"></span><span class="what"><span class="where">國際市場 買棉被</span><span class="desc">至少問三家比價．架軫棉被店</span></span></div>
+    <div class="tl-row"><span class="time">13:00</span><span class="dot"></span><span class="what"><span class="where">甘川洞文化村 ★</span><span class="desc">手翻書．眺望台．小王子</span></span></div>
+    <div class="tl-row"><span class="time">15:30</span><span class="dot"></span><span class="what"><span class="where">計程車 → 白淺灘文化村 ★</span><span class="desc">海景咖啡．絕影海岸</span></span></div>
+    <div class="tl-row"><span class="time">17:30</span><span class="dot"></span><span class="what"><span class="where">返回西面．樂天百貨</span><span class="desc">10:30-20:00．tamburins 香水 1F / 無印頸枕 B1 / The North Face 5F</span></span></div>
+    <div class="tl-row"><span class="time">21:00</span><span class="dot"></span><span class="what"><span class="where">回飯店拿行李 & 搭計程車 → 【 Paul Mare Pool Villa 】Check-in</span><span class="desc">地址：부산광역시 해운대구 송정중앙로6번길 86 (8F)</span></span></div>
+  </div>
+
+  <div class="note">
+    <b>⚠ 今日提醒</b>　走爆路！穿最好穿的鞋 · 甘川到白淺灘搭計程車，地鐵不便 · 樂天百貨香水買起來 · 今天是胖胖生日喔 🎂
+  </div>
+
+  <div class="page-num">— 07 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 08 — 富平 + 國際市場 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 2 · 南浦</span>
+
+  <div class="site-top">
+    <div>
+      <div class="eyebrow-day">DAY 02 ／ MARKET</div>
+      <div class="site-name">富平 ㆍ 國際</div>
+      <div class="site-name-kr">부평깡통시장 · 국제시장</div>
+    </div>
+    <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EB%B6%80%ED%8F%89%EA%B9%A1%ED%86%B5%EC%8B%9C%EC%9E%A5" alt="Naver Map QR">
+  </div>
+
+  <div class="section-rule"><span class="label">— 富平罐頭市場 ／ 부평깡통시장 —</span><span class="line"></span></div>
+  <div class="body-txt">
+    <p>1910 年日治時期就已成形的百年老市場，名字源自韓戰後——當時美軍補給的<b>罐頭</b>（깡통）食品在這裡大量流通，市場便以此得名。釜山人凌晨工作收工後的飯堂、留學生宵夜的天堂，800 多家攤位密密排成迷宮。</p>
+    <p style="margin-top:2mm">2013 年起設「夜市專區」（밤도깨비야시장），每天 19:30 後攤位集中中央街，<b>炸雞排、年糕、紅豆粥、海鮮煎餅</b>輪番上桌。小貼：店家現金優先、可比手畫腳指物、深夜小心扒手。</p>
+  </div>
+  <div class="bullets" style="margin-top:2mm">
+    <div class="b"><span class="n">01</span><span class="t"><b>깡돼후 酥炸豬排</b><span>12:00–22:30．60 年老攤．厚切豬排沾起司或原味</span></span></div>
+    <div class="b"><span class="n">02</span><span class="t"><b>양산집 養汕家血腸湯</b><span>深夜限定．清爽湯頭．配韓式燒酒</span></span></div>
+    <div class="b"><span class="n">03</span><span class="t"><b>帝王蟹</b><span>札嘎其新東亞市場 85 / 87 號攤．秤重現殺．清蒸／泡飯／炒蛋黃</span></span></div>
+  </div>
+
+  <div class="section-rule"><span class="label">— 國際市場 ／ 국제시장 —</span><span class="line"></span></div>
+  <div class="body-txt">
+    <p>1945 年光復後形成，1950 年韓戰、北方難民南逃至釜山港，在此擺攤求生，逐漸長成<b>韓國規模最大的舊式露天市場</b>。占地約 22,000 坪、分 A–F 六區，賣<b>棉被、衣物、廚具、五金、布料</b>，是釜山人的「平價百貨」。2014 年國民電影《國際市場》以此為背景，又翻紅一波。</p>
+    <p style="margin-top:2mm">棉被名產源自韓戰移民傳承的手工縫製文化，<b>C 區巷弄</b>店家最集中。殺價文化重——第一句先砍 30%、走兩步老闆會追出來，<b>多比 3 家</b>絕不會虧。隔壁就是 <b>BIFF 廣場</b>（釜山國際電影節），夜晚整條街燈火明亮。</p>
+    <p style="color:var(--mute);font-size:9.5px;margin-top:2mm">攻略貼：Threads @o__piao.k_ 有實戰殺價教學</p>
+  </div>
+
+  <div class="info-card">
+    <div class="meta">
+      <b>富平罐頭市場 ／ INFO</b>
+      <div class="row"><span class="k">地鐵</span>1 號線 札嘎其站　7 號出口</div>
+      <div class="row"><span class="k">營業</span>09:00 – 23:00　·　買棉被一定要殺價</div>
+    </div>
+  </div>
+
+  <div class="page-num">— 08 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 09 — 甘川洞文化村 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 2 · GAMCHEON</span>
+  <div class="hero-photo" data-label="甘川洞文化村">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gamcheon_Culture_Village.jpg?width=900" alt="甘川洞文化村" onerror="this.style.opacity=0">
+    <div class="stripe">韓國馬丘比丘 ／ MACHU PICCHU OF KOREA</div>
+  </div>
+
+  <div style="padding:4mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 02 ／ ★ HISTORY SITE</div>
+        <div class="site-name">甘川洞文化村</div>
+        <div class="site-name-kr">감천문화마을 · 階梯上的彩虹</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EA%B0%90%EC%B2%9C%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>1950 年代韓戰爆發，大批難民湧入釜山港。無處可去的人們，在天馬山（천마산）的山坡上層層堆疊起木板屋。為了讓家家戶戶都看得到陽光，所有房子都沒有遮擋前戶的視線——這是「人人都見天」的居住默契。</p>
+      <p>2009 年起，政府與藝術家發起「夢之村」改造計畫，在斑駁外牆畫上壁畫、塞進文創小店與咖啡廳，難民村翻身成觀光勝地，被外媒譽為「韓國馬丘比丘」。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>手翻書牆 ／ 兩處</b><span>翻動連續畫頁，記得拍兩次留念</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>甘川洞眺望台</b><span>俯瞰彩色階梯最佳機位，下午光線最美</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>小王子與沙漠狐 ／ 兩處</b><span>新版較好拍，記得排隊禮讓</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>甘川洞文化村 ／ INFO</b>
+        <div class="row"><span class="k">地址</span>釜山西區甘川 2 洞</div>
+        <div class="row"><span class="k">時間</span>09:00 – 18:00（全年開放）　·　免費</div>
+        <div class="row"><span class="k">交通</span>地鐵土城站 → 接駁巴士　·　紙本地圖 ₩ 2,000</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 09 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 10 — 白淺灘文化村 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 2 · HUINNYEOULGIL</span>
+  <div class="hero-photo" data-label="白淺灘文化村">
+    <img src="images/白淺灘.png" alt="白淺灘文化村" onerror="this.style.opacity=0">
+    <div class="stripe">海岸絕景村 ／ COASTAL VILLAGE</div>
+  </div>
+
+  <div style="padding:4mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 02 ／ ★ HISTORY SITE</div>
+        <div class="site-name">白淺灘文化村</div>
+        <div class="site-name-kr">흰여울문화마을 · 浪花裡的村莊</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%ED%9D%B0%EC%97%AC%EC%9A%B8%EB%AC%B8%ED%99%94%EB%A7%88%EC%9D%84" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>地名「흰여울」意為「白色淺灘」——這裡的海岸礁石被海浪沖刷得潔白如雪。1950 年代韓戰，影島成為難民避風港，人們在海蝕崖頂的狹長地帶搭建房舍，戶戶面海。</p>
+      <p>近年因電影《辯護人》《變身怪醫》《沒有你的生日》取景而走紅。狹窄巷弄、藍白色房舍、礁岸步道與遠方影島大橋構成最具釜山感的明信片風景。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>海景咖啡廳</b><span>整面落地窗看海．推薦下午茶時段</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>絕影海岸 散步道</b><span>1.7km 沿崖步道．日落最美</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>白淺灘隧道</b><span>網美打卡點．穿過去就是海</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>白淺灘文化村 ／ INFO</b>
+        <div class="row"><span class="k">地址</span>釜山影島區絕影路 1 街</div>
+        <div class="row"><span class="k">交通</span>計程車從甘川村 約 15 分　·　免費</div>
+        <div class="row"><span class="k">提醒</span>居民區 請輕聲</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 10 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 11 — 樂天百貨西面 + L.POINT -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 2 · 西面</span>
+  <span class="page-tag">樂天 ／ 購物</span>
+
+  <div class="site-top">
+    <div>
+      <div class="eyebrow-day">DAY 02 ／ SHOPPING</div>
+      <div class="site-name">樂天百貨</div>
+      <div class="site-name-kr">롯데백화점 서면점</div>
+    </div>
+    <span class="tag-red">10:30–20:00</span>
+  </div>
+
+  <div class="section-rule"><span class="label">— 購 物 清 單 —</span><span class="line"></span></div>
+  <div class="bullets">
+    <div class="b" style="margin-bottom: 2mm;"><span class="n">5F</span><span class="t"><b>The North Face</b><span>便宜衣服．去看看</span></span></div>
+    <div class="b" style="margin-bottom: 2mm;"><span class="n">1F</span><span class="t"><b>tamburins 香水</b><span>韓國話題小眾品牌．人氣 Berry Boom／Pulpy</span></span></div>
+    <div class="b" style="margin-bottom: 2mm;"><span class="n">B1</span><span class="t"><b>無印良品 頸枕</b><span>長途回程必備．記得退稅</span></span></div>
+  </div>
+
+  <div>
+    <img style="width: 60%;" src="images/L.POINT.jpeg" alt="L.POINT barcode">
+  </div>
+
+  <div style="margin-top:4mm;padding:4mm;background:#f0fbf2;border:1px solid #06c755;border-left:5px solid #06c755;border-radius:1mm">
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:2.5mm">
+      <span style="background:#06c755;color:#fff;font-family:'Klee One',serif;font-size:10px;letter-spacing:2px;padding:3px 9px;border-radius:2mm">LINE PAY</span>
+      <span style="font-family:'Noto Serif TC',serif;font-size:13px;letter-spacing:.08em;color:var(--ink)">10% 回饋活動 🎁</span>
+    </div>
+    <div style="font-size:10.5px;line-height:1.7;color:#2a2520">
+      <div><span style="display:inline-block;width:42px;color:var(--mute);font-size:10px">期間</span>2026 / 06 / 04 – 06 / 14</div>
+      <div><span style="display:inline-block;width:42px;color:var(--mute);font-size:10px">條件</span>單筆滿 <b>₩ 100,000</b> + LINE PAY 付款</div>
+      <div><span style="display:inline-block;width:42px;color:var(--mute);font-size:10px">上限</span>每人 500 點（≈ 買 5,000 台幣拿滿）</div>
+      <div style="margin-top:2mm;color:var(--mute);font-size:9.5px;line-height:1.6"><span style="display:inline-block;width:42px;color:var(--mute);font-size:10px">門市</span>釜山總店．光復店．東萊店．Centum City．樂天 Outlet 金海店．樂天 Mall 東釜山店</div>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:3mm">
+    <b>動線提醒</b>　逛完百貨直接回飯店取行李，地鐵 2 號線從西面到松亭約 50 分鐘（轉乘海雲台線），或搭計程車直接前往飯店。
+  </div>
+
+  <div class="page-num">— 11 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 12 — DAY 3 概覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY THREE</span>
+  <span class="page-tag">海岸之旅</span>
+  <div class="day-head">
+    <div class="lhs">
+      <div class="e">D A Y　0 3</div>
+      <div class="big">海雲台<span>看海</span></div>
+    </div>
+    <div class="rhs">
+      <div class="date">2026 / 06 / 11</div>
+      <div>목 요 일　·　星 期 四</div>
+      <div style="margin-top:1mm">HAEUNDAE</div>
+    </div>
+  </div>
+
+  <div class="photo-collage">
+    <div class="ph p1"><div class="pi" data-label="海雲台沙灘"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Haeundae_Beach.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">HAEUNDAE</div></div>
+    <div class="ph p2"><div class="pi" data-label="海東龍宮寺"><img src="images/5.jpg" alt="" onerror="this.style.opacity=0"></div><div class="cap">YONGGUNGSA</div></div>
+    <div class="ph p3"><div class="pi" data-label="青沙浦"><img src="images/6.jpg" alt="" onerror="this.style.opacity=0"></div><div class="cap">CHEONGSAPO</div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-row"><span class="time">08:30</span><span class="dot"></span><span class="what"><span class="where">早餐．佳宴長海帶湯專門店</span><span class="desc">慶祝韓式生日的儀式感</span></span></div>
+    <div class="tl-row"><span class="time">10:00</span><span class="dot"></span><span class="what"><span class="where">[Skyline Luge 滑車]</span><span class="desc">$ 649　·　9:30 集合</span></span></div>
+    <div class="tl-row"><span class="time">12:30</span><span class="dot"></span><span class="what"><span class="where">海東龍宮寺 ★ or 韓屋咖啡．도깨비방앗간</span><span class="desc">海邊唯一的千年寺院 or 海東龍宮寺店．漂亮冰</span></span></div>
+    <div class="tl-row"><span class="time">14:00</span><span class="dot"></span><span class="what"><span class="where">[海岸列車]　松亭 → 青沙浦</span><span class="desc">松亭站售票處買票．₩ 7,000 / 單程．4.5km / 25 分</span></span></div>
+    <div class="tl-row"><span class="time">15:00</span><span class="dot"></span><span class="what"><span class="where">青沙浦站 ／ DIART COFFEE</span><span class="desc">必吃土耳其水牛奶油麵包</span></span></div>
+    <div class="tl-row"><span class="time">17:30</span><span class="dot"></span><span class="what"><span class="where">[天空膠囊]　18:00~18:30 場次</span><span class="desc">青沙浦 → 尾浦．17:30 就到現場排隊 2F．出示 QR Code 入場</span></span></div>
+    <div class="tl-row"><span class="time">19:34</span><span class="dot"></span><span class="what"><span class="where">日落 ／ 海雲台</span><span class="desc">糖餅．汗蒸幕 (~22:00 有時間的話)．市場逛街</span></span></div>
+    <div class="tl-row"><span class="time">21:00</span><span class="dot"></span><span class="what"><span class="where">晚餐．味贊王鹽烤肉 海雲台店</span><span class="desc">11:30–23:00（15:00–17:00 休息）．最後點餐 22:00</span></span></div>
+  </div>
+
+  <div class="page-num">— 12 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 13 — 海東龍宮寺 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 3 · HAEDONG YONGGUNGSA</span>
+  <div class="hero-photo" data-label="海東龍宮寺">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Haedong_Yonggungsa.jpg?width=900" alt="海東龍宮寺" onerror="this.style.opacity=0">
+    <div class="stripe">海邊唯一的千年寺院 ／ TEMPLE BY THE SEA</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 03 ／ ★ HISTORY SITE</div>
+        <div class="site-name">海東龍宮寺</div>
+        <div class="site-name-kr">해동용궁사 · 龍宮般的海上寺院</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%ED%95%B4%EB%8F%99%EC%9A%A9%EA%B6%81%EC%82%AC" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>始建於 1376 年高麗時代，由懶翁禪師奉旨創建，原名「普門寺」。傳說禪師在乾旱年代夢見海龍王指示「於東海邊建寺，世人福報則大」，於是擇此岩岸為址。</p>
+      <p>朝鮮時代壬辰倭亂時被燒毀，1930 年代由通度寺重建，並改名「海東龍宮寺」——韓國「東海邊上的龍宮寺」之意。是<b>韓國唯一臨海寺廟</b>，殿堂直接坐落於海岸礁石上，108 階「煩惱階梯」拾級而下，海浪、紅瓦、金佛交織成一幅活的水墨畫。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>108 階煩惱階梯</b><span>下到底洗去 108 種煩惱</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>大雄寶殿前海景</b><span>左右兩座石塔．第一道海風</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>得男佛 ／ 海水觀音</b><span>求子求姻緣．銅板擲入願池</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>海東龍宮寺 ／ INFO</b>
+        <div class="row"><span class="k">地址</span>釜山機張郡機張邑龍宮街 86</div>
+        <div class="row"><span class="k">時間</span>04:30 – 19:20　·　免費</div>
+        <div class="row"><span class="k">提醒</span>請勿進入殿內拍攝</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 13 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 14 — 海岸列車 + 青沙浦 -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 3 · BEACH TRAIN</span>
+  <div class="hero-photo" style="height:62mm" data-label="海岸列車">
+    <img src="images/海岸列車.png" alt="海岸列車 + 天空膠囊" style="object-position:right center" onerror="this.style.opacity=0">
+    <div class="stripe">沿海岸跑的雙列車 ／ COASTAL TRAINS</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top" style="margin-top:0">
+      <div>
+        <div class="eyebrow-day">DAY 03 ／ COASTAL TRAIN</div>
+        <div class="site-name">海岸列車</div>
+        <div class="site-name-kr">해변열차 · 沿著海邊跑的火車</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fwww.bluelinepark.com" alt="Blueline Park QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 路 線 ／ ROUTES —</span><span class="line"></span></div>
+    <div class="bullets" style="font-size:10.5px">
+      <div class="b"><span class="n">海</span><span class="t"><b>海岸列車</b>　尾浦 ↔ 松亭　全長 4.5 km　約 25 分　$ 185 / 單程<span>夏季旺季末班 21:00（松亭出發）</span></span></div>
+      <div class="b"><span class="n">空</span><span class="t"><b>天空膠囊列車</b>　尾浦 ↔ 青沙浦　2.0 km　約 30 分　₩ 50,000 / 雙人<span>需預約．本次 6/11 18:00 場次</span></span></div>
+    </div>
+
+    <div style="margin-top:3mm">
+      <img src="images/海岸列車地圖.png" alt="海岸列車路線圖" style="width:70%;display:block;margin-left:auto">
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>青沙浦站　DIART COFFEE</b>
+        <div class="row"><span class="k">必點</span>土耳其水牛奶油麵包　·　下車先吃，再上 2F 排膠囊</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 14 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 15 — 天空膠囊 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 3 · 天空膠囊</span>
+
+  <div class="site-top">
+    <div>
+      <div class="eyebrow-day">DAY 03 ／ SKY CAPSULE</div>
+      <div class="site-name">天空膠囊</div>
+      <div class="site-name-kr">스카이캡슐 · 高架上的彩色糖果</div>
+    </div>
+    <span class="tag-red">18:00 場次</span>
+  </div>
+
+  <div class="section-rule"><span class="label">— 票 券 確 認 —</span><span class="line"></span></div>
+
+  <div style="margin-top:3mm;border:1px solid var(--ink);overflow:hidden">
+    <img src="images/天空膠囊票券.png" alt="天空膠囊票券" style="width:100%;display:block">
+  </div>
+
+  <div style="margin-top:6mm;display:grid;grid-template-columns:1fr 1px 1fr;gap:5mm">
+    <div>
+      <div style="display:flex;align-items:center;gap:6px;margin-bottom:2.5mm">
+        <span style="background:#1a1a1a;color:#fff;font-family:'Klee One',serif;font-size:9px;letter-spacing:2px;padding:2px 8px">TICKET</span>
+        <span style="font-family:'Noto Serif TC',serif;font-size:12.5px;letter-spacing:.1em;color:var(--ink)">票券資訊</span>
+      </div>
+      <div style="font-size:10px;line-height:1.75;color:#2a2520;display:grid;grid-template-columns:8mm 1fr;gap:3px 4px">
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">日期</span><span>2026 / 06 / 11（四）</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">場次</span><span>第 20 場　18:00–18:30 入場</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">路線</span><span>青沙浦 → 尾浦（單程）</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">票數</span><span>雙人單程票</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">金額</span><span>₩ 50,000</span>
+      </div>
+    </div>
+    <div style="background:var(--line-soft)"></div>
+    <div>
+      <div style="display:flex;align-items:center;gap:6px;margin-bottom:2.5mm">
+        <span style="background:#1a1a1a;color:#fff;font-family:'Klee One',serif;font-size:9px;letter-spacing:2px;padding:2px 8px">ORDER</span>
+        <span style="font-family:'Noto Serif TC',serif;font-size:12.5px;letter-spacing:.1em;color:var(--ink)">訂單資訊</span>
+      </div>
+      <div style="font-size:10px;line-height:1.75;color:#2a2520;display:grid;grid-template-columns:8mm 1fr;gap:3px 4px">
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">訂單</span><span>RS26007533915</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">票號</span><span>26007829508-1</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">狀態</span><span>預訂完成（有效機票）</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">帳號</span><span style="word-break:break-all">tsnoy23694549@gmail.com</span>
+        <span style="color:var(--red);font-size:9px;letter-spacing:1px">密碼</span><span>1234</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="note" style="margin-top:6mm;">
+    <b>登車順序</b>　① 目前出發時間優先　② 重新登車（先到先得）。<br>
+    <b>場次解釋</b>　「空中膠囊」指可在指定時間內依序登車，<u>非</u>實際出發或到達時間。終點站尾浦／松亭所有乘客必須下車。<br>
+    <b>停車</b>　停車優惠條碼僅適用一輛車、限時 2 小時。
+  </div>
+
+  <div class="page-num">— 15 —</div>
+</article>
+<!-- ============================================== -->
+<!-- PAGE 16 — DAY 4 概覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY FOUR</span>
+  <span class="page-tag">古城之旅</span>
+  <div class="day-head">
+    <div class="lhs">
+      <div class="e">D A Y　0 4</div>
+      <div class="big">慶州<span>古都</span></div>
+    </div>
+    <div class="rhs">
+      <div class="date">2026 / 06 / 12</div>
+      <div>금 요 일　·　星 期 五</div>
+      <div style="margin-top:1mm">GYEONGJU</div>
+    </div>
+  </div>
+
+  <div class="photo-collage blob">
+    <div class="ph p1"><div class="pi" data-label="瞻星台"><img src="images/4.webp" alt="" onerror="this.style.opacity=0"></div><div class="cap">CHEOMSEONGDAE</div></div>
+    <div class="ph p2"><div class="pi" data-label="大陵苑古墳"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daereungwon.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">DAEREUNGWON</div></div>
+    <div class="ph p3"><div class="pi" data-label="月精橋夜景"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Woljeonggyo_Bridge.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">WOLJEONGGYO</div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-row"><span class="time">09:00</span><span class="dot"></span><span class="what"><span class="where">Check-out 松亭 → 海雲台巴士站</span><span class="desc">先吃早餐．Check-out．搭計程車前往巴士站</span></span></div>
+    <div class="tl-row"><span class="time">10:20</span><span class="dot"></span><span class="what"><span class="where">[高速巴士] 海雲台 → 慶州</span><span class="desc">車上不可吃東西和杯裝飲料！車程約 80 分．先買回程 6/13 15:00 票</span></span></div>
+    <div class="tl-row"><span class="time">12:00</span><span class="dot"></span><span class="what"><span class="where">抵達 慶州市外巴士站 → Check-in 慶州韓屋 사다함</span><span class="desc">搭計程車前往住宿．寄放行李．借自行車 (需 13:00 後)<br>地址：경북 경주시 원화로182번길 16-4 (16:00 後可入住)</span></span></div>
+    <div class="tl-row"><span class="time">14:00</span><span class="dot"></span><span class="what"><span class="where">瞻星台 ★ 大陵苑 ★</span><span class="desc">同一散步區．腳踏車順路</span></span></div>
+    <div class="tl-row"><span class="time">17:00</span><span class="dot"></span><span class="what"><span class="where">皇理團路 散步 吃小吃</span><span class="desc">紅豆餅．南瓜薯條．起司十元燒</span></span></div>
+    <div class="tl-row"><span class="time">19:00</span><span class="dot"></span><span class="what"><span class="where">晚餐・李豐女九老菜包飯</span><span class="desc">慶州菜包飯街 · 09:00–20:30</span></span></div>
+    <div class="tl-row"><span class="time">20:30</span><span class="dot"></span><span class="what"><span class="where">月精橋 ★ 東宮月池 ★ 夜景</span><span class="desc">售票至 21:30　夜燈下的千年王朝</span></span></div>
+  </div>
+
+  <div class="note">
+    <b>⚠ 巴士禁食提醒</b>　手搖飲、咖啡、冰品、熱食一律禁止。<b>只有蓋子鎖緊的瓶裝水</b>可帶上車。
+  </div>
+
+  <div class="page-num">— 16 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 17 — 瞻星台 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 4 · CHEOMSEONGDAE</span>
+  <div class="hero-photo" data-label="瞻星台">
+    <img src="images/瞻星台.png" alt="瞻星台" onerror="this.style.opacity=0">
+    <div class="stripe">東亞最古老天文台 ／ ASIA'S OLDEST OBSERVATORY</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 04 ／ ★ HISTORY SITE</div>
+        <div class="site-name">瞻 星 台</div>
+        <div class="site-name-kr">첨성대 · 千年仰望星空之塔</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EC%B2%A8%EC%84%B1%EB%8C%80" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>建於公元 632–647 年新羅善德女王時期，是<b>東亞現存最古老的天文台</b>，亦為韓國國寶第 31 號。瞻星台原意「望星之台」，由 362 塊花崗岩堆砌成瓶形結構——對應一年 362 天。</p>
+      <p>塔身分 27 層，對應善德女王為新羅第 27 代君主；上下方形基座、中段圓筒、頂端井字石，象徵天圓地方。新羅天文官在此觀測日月星辰、推算曆法、占卜農時，這座 9.17 公尺高的小塔，是當年整個王朝的時間與宇宙秩序所在。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>362 塊石頭數一遍</b><span>對應一年日數．千年數學的浪漫</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>27 層 = 善德女王</b><span>新羅第 27 代．韓國史上首位女王</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>夜間打燈最美</b><span>大陵苑夜景一線串聯</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>瞻星台 ／ INFO</b>
+        <div class="row"><span class="k">地址</span>慶州市仁旺洞 839-1</div>
+        <div class="row"><span class="k">時間</span>戶外全日開放　·　免費</div>
+        <div class="row"><span class="k">交通</span>大陵苑徒步 3 分</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 17 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 18 — 大陵苑 + 天馬塚 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 4 · DAEREUNGWON</span>
+  <div class="hero-photo" data-label="大陵苑">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daereungwon.jpg?width=900" alt="大陵苑" onerror="this.style.opacity=0">
+    <div class="stripe">新羅王族長眠之地 ／ ROYAL TOMB COMPLEX</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 04 ／ ★ HISTORY SITE</div>
+        <div class="site-name">大陵苑 · 天馬塚</div>
+        <div class="site-name-kr">대릉원 · 천마총 · 草丘下的王朝</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EB%8C%80%EB%A6%89%EC%9B%90" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>大陵苑佔地 12.5 萬坪，是新羅王族的<b>巨型古墳群</b>，目前可見 23 座圓丘狀大墓，地下還有更多未開挖。新羅墓室為「積石木槨墳」——木棺外覆巨石、再蓋厚土層，盜墓難度極高，因此 1500 年來文物保存完整。</p>
+      <p>其中最有名的就是 1973 年發掘的<b>天馬塚</b>。考古隊在墓中出土超過 1 萬 1 千件文物，包括純金王冠、金腰帶、玉飾，最珍貴的是一幅畫在白樺樹皮馬鞍墊上的「<b>天馬圖</b>」——這幅韓國現存最古老的繪畫，讓墓室得名「天馬塚」。現在墓室開放遊客進入參觀，是<u>韓國唯一可入內的新羅古墳</u>。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>天馬塚內部</b><span>看純金王冠複製品．感受 1500 年前王者氣勢</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>皇南大塚</b><span>23 座中最大．雙圓丘墳獨特造型</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>水井旁巨樹</b><span>網美必拍機位．秋季楓葉絕美</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>大陵苑 ／ INFO</b>
+        <div class="row"><span class="k">時間</span>09:00 – 22:00（夜間打燈）　·　₩ 3,000</div>
+        <div class="row"><span class="k">面積</span>12.5 萬坪．步行約 1 小時</div>
+        <div class="row"><span class="k">交通</span>瞻星台旁</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 18 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 19 — 月精橋 + 東宮月池 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 4 · WOLJEONGGYO · WOLJI</span>
+  <div class="hero-photo" data-label="月精橋．東宮月池">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Woljeonggyo_Bridge.jpg?width=900" alt="月精橋" onerror="this.style.opacity=0">
+    <div class="stripe">慶州夜景代表 ／ NIGHT OF GYEONGJU</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 04 ／ ★ HISTORY SITE</div>
+        <div class="site-name">月精橋 · 東宮月池</div>
+        <div class="site-name-kr">월정교 · 동궁과 월지</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EB%8F%99%EA%B6%81%EA%B3%BC%20%EC%9B%94%EC%A7%80" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 月 精 橋 —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>新羅景德王 19 年（公元 760 年）所建的木造大橋，連接月城王宮與南山禪寺，全長 60 餘公尺。原橋毀於朝鮮時代，遺址被發現後，慶州市以 12 年時間參考新羅文獻復原，<b>2018 年重新落成</b>。夜間打燈倒映川中，是慶州最被 IG 洗版的一張照片。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 東 宮 與 月 池 —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>新羅文武王 14 年（公元 674 年）所建，原為太子寢宮與宴會園林，王朝結束後荒廢千年，朝鮮時代詩人見此「殘池雁鴨棲止」，遂改名「<b>雁鴨池</b>」。1975 年挖掘出土文物確認原名為「月池」，現以新羅原名重命。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>月精橋夜景</b><span>橋身倒影川中．攝影師排隊機位</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>月池倒映臨海殿</b><span>新羅王朝最後的繁華．無風夜池面如鏡</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>東宮與月池 ／ INFO</b>
+        <div class="row"><span class="k">時間</span>09:00 – 22:00　售票至 21:30　·　₩ 3,000</div>
+        <div class="row"><span class="k">推薦</span>傍晚進場看日落＋夜景</div>
+        <div class="row"><span class="k">距離</span>月精橋走路 15 分</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 19 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 20 — 皇理團路 + 紅豆餅 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 4 · 皇理團路</span>
+
+  <div class="site-top">
+    <div>
+      <div class="eyebrow-day">DAY 04 ／ STREET FOOD</div>
+      <div class="site-name">皇理團路</div>
+      <div class="site-name-kr">황리단길 · 慶州最潮韓屋街</div>
+    </div>
+    <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fnaver.me%2FGUwSCIgn" alt="Naver Map QR">
+  </div>
+
+  <div style="margin-top:4mm;">
+    <div class="body-txt">
+      <p>「皇理團路」名字源自首爾梨泰院的「경리단길」（經理團路）——意為「最潮的散步街」。慶州這條位於大陵苑南側、橫越皇南洞的小巷，由破舊韓屋翻新成咖啡廳、小店、文創 atelier，迅速成為慶州必訪打卡街區。</p>
+      <p style="margin-top:2mm">沒有大景點，純粹散步、吃小吃、買文創。傍晚走來，每一棟韓屋燈籠都亮起，整條街柔黃光暈裡，像走進千年前的市井。</p>
+    </div>
+  </div>
+
+  <div class="photo-mini-row">
+    <div class="ph-mini" data-label="韓屋街景"><img src="images/慶州紅豆餅.webp" alt="" onerror="this.style.opacity=0"></div>
+    <div class="ph-mini" data-label="夜燈籠"><img src="images/3.jpg" alt="" onerror="this.style.opacity=0"></div>
+    <div class="ph-mini" data-label="清水堂庭院"><img src="images/2.webp" alt="" onerror="this.style.opacity=0"></div>
+  </div>
+
+  <div class="section-rule"><span class="label">— 必 吃 小 吃 —</span><span class="line"></span></div>
+  <div class="bullets">
+    <div class="b"><span class="n">01</span><span class="t"><b>慶州紅豆餅 경주빵</b><span>慶州特產．薄皮包紅豆餡．買一盒帶回國當伴手禮</span></span></div>
+    <div class="b"><span class="n">02</span><span class="t"><b>南瓜薯條</b><span>橘黃色酥炸南瓜條．現點現炸．甜得很乾淨</span></span></div>
+    <div class="b"><span class="n">03</span><span class="t"><b>起司十元燒</b><span>韓元 1 元硬幣大小的雞蛋糕．牽絲起司．拍照神器</span></span></div>
+    <div class="b"><span class="n">04</span><span class="t"><b>清水堂 韓屋咖啡</b><span>10:30–21:00．皇南洞最美韓屋庭院．純米麻糬冰</span></span></div>
+  </div>
+
+  <div class="info-card">
+    <div class="meta">
+      <b>皇理團路 ／ INFO</b>
+      <div class="row"><span class="k">位置</span>大陵苑南側．皇南洞　·　最佳傍晚 17:00–20:00</div>
+      <div class="row"><span class="k">晚餐</span>李豐女九老菜包飯　09:00–20:30</div>
+    </div>
+  </div>
+
+  <div class="page-num">— 20 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 21 — DAY 5 概覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY FIVE</span>
+  <span class="page-tag">古蹟/返家</span>
+  <div class="day-head">
+    <div class="lhs">
+      <div class="e">D A Y　0 5</div>
+      <div class="big">佛國<span>返程</span></div>
+    </div>
+    <div class="rhs">
+      <div class="date">2026 / 06 / 13</div>
+      <div>토 요 일　·　星 期 六</div>
+      <div style="margin-top:1mm">BULGUKSA → HOME</div>
+    </div>
+  </div>
+
+  <div class="photo-collage">
+    <div class="ph p1"><div class="pi" data-label="佛國寺"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa.jpg?width=500" alt="" onerror="this.style.opacity=0"></div><div class="cap">BULGUKSA</div></div>
+    <div class="ph p2"><div class="pi" data-label="全州鄉村飯桌"><img src="images/IMG_8528-1.jpeg" alt="" onerror="this.style.opacity=0"></div><div class="cap">SEOKGURAM</div></div>
+    <div class="ph p3"><div class="pi" data-label="石窟庵"><img src="images/1.jpg" alt="" onerror="this.style.opacity=0"></div><div class="cap">GIMHAE</div></div>
+  </div>
+
+  <div class="timeline">
+    <div class="tl-row"><span class="time">09:00</span><span class="dot"></span><span class="what"><span class="where">Check-out & 吃早餐</span><span class="desc">最晚 11:00 Check-out．行李可寄放至 15:00</span></span></div>
+    <div class="tl-row"><span class="time">10:00</span><span class="dot"></span><span class="what"><span class="where">出發 → 佛國寺</span><span class="desc">市區巴士約 40 分</span></span></div>
+    <div class="tl-row"><span class="time">11:00</span><span class="dot"></span><span class="what"><span class="where">佛國寺 ★ 石窟庵（時間夠就去）</span><span class="desc">UNESCO 世界遺產．多寶塔／釋迦塔<br>前往石窟庵：佛國寺停車場轉 12 號公車．車程約 15~20 分</span></span></div>
+    <div class="tl-row"><span class="time">14:00</span><span class="dot"></span><span class="what"><span class="where">午餐．全州鄉村飯桌</span><span class="desc">佛國寺對面韓屋．8:00–20:00</span></span></div>
+    <div class="tl-row"><span class="time">15:00</span><span class="dot"></span><span class="what"><span class="where">[高速巴士] 慶州 → 金海機場</span><span class="desc">約 90 分</span></span></div>
+    <div class="tl-row"><span class="time">17:30</span><span class="dot"></span><span class="what"><span class="where">抵達金海機場 退稅</span><span class="desc">一個人去 2F Gate 4 自助退稅機，一個人 Check-in</span></span></div>
+    <div class="tl-row"><span class="time">18:45</span><span class="dot"></span><span class="what"><span class="where">【 虎航 IT607 】機場 Check-in</span><span class="desc">20:45 起飛 → 22:10 TPE</span></span></div>
+  </div>
+
+  <div class="page-num">— 21 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 22 — 佛國寺 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 5 · BULGUKSA</span>
+  <div class="hero-photo" data-label="佛國寺">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bulguksa.jpg?width=900" alt="佛國寺" onerror="this.style.opacity=0">
+    <div class="stripe">UNESCO 世界遺產 ／ WORLD HERITAGE</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 05 ／ ★ HISTORY SITE</div>
+        <div class="site-name">佛 國 寺</div>
+        <div class="site-name-kr">불국사 · 佛之國度</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EB%B6%88%EA%B5%AD%EC%82%AC" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>創建於新羅法興王 15 年（公元 528 年），原為小規模寺廟。景德王 10 年（751 年）由宰相<b>金大城</b>主持大規模重建，前後耗時 23 年完工。新羅佛教建築技藝在此達到頂峰，被認為是「人世間佛之國度的具現」。</p>
+      <p>朝鮮時代壬辰倭亂（1593 年）幾乎全毀，現存殿堂多為 1973 年朴正熙時期重建。但石造部分——青雲橋／白雲橋、紫霞門、大雄殿前的<b>多寶塔</b>與<b>釋迦塔</b>——皆為新羅原物，1995 年與石窟庵共同登錄 UNESCO 世界文化遺產。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>多寶塔 ／ 國寶 20 號</b><span>10 元韓幣硬幣上的那座塔．非對稱裝飾石塔</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>釋迦塔 ／ 國寶 21 號</b><span>三層方塔．新羅石塔典型．內藏世界最古印刷品</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>青雲／白雲橋</b><span>33 階通往大雄殿．象徵脫離凡俗</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>佛國寺 ／ INFO</b>
+        <div class="row"><span class="k">時間</span>09:00 – 17:30　·　₩ 6,000</div>
+        <div class="row"><span class="k">交通</span>慶州市內 10／11 號公車</div>
+        <div class="row"><span class="k">午餐</span>對面 全州鄉村飯桌</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 22 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 23 — 石窟庵 ★ -->
+<!-- ============================================== -->
+<article class="page" style="padding:0">
+  <span class="brand" style="position:absolute;top:6mm;left:8mm;background:#1a1a1a;color:#fff;padding:4px 14px;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.25)">DAY 5 · SEOKGURAM</span>
+  <div class="hero-photo" data-label="石窟庵">
+    <img src="images/石窟庵.jpg" alt="石窟庵" style="object-position:center top" onerror="this.style.opacity=0">
+    <div class="stripe">石窟中的釋迦如來 ／ STONE GROTTO</div>
+  </div>
+
+  <div style="padding:6mm 12mm 14mm 12mm;display:flex;flex-direction:column;flex:1">
+    <div class="site-top">
+      <div>
+        <div class="eyebrow-day">DAY 05 ／ ★ HISTORY SITE</div>
+        <div class="site-name">石 窟 庵</div>
+        <div class="site-name-kr">석굴암 · 山中的石佛聖殿</div>
+      </div>
+      <img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fmap.naver.com%2Fp%2Fsearch%2F%EC%84%9D%EA%B5%B4%EC%95%94" alt="Naver Map QR">
+    </div>
+
+    <div class="section-rule"><span class="label">— 歷 史 ／ HISTORY —</span><span class="line"></span></div>
+    <div class="body-txt">
+      <p>與佛國寺同樣由金大城主持，公元 751 年起建、774 年完工的人造花崗岩石窟。坐落於吐含山東側，主室為穹頂圓形空間，正中安置 3.5 公尺高的<b>釋迦如來坐像</b>，背壁雕滿菩薩、十大弟子與四天王浮雕——是新羅佛教雕塑藝術的最高傑作。</p>
+      <p>釋迦如來像面朝東海，傳說可在春分秋分時，迎接從海平面升起的第一道朝陽——這是新羅工匠對「光照佛身」的數理計算。1995 年與佛國寺共同登錄 UNESCO 世界文化遺產，現在洞窟入口加裝玻璃保護，遊客只能隔窗瞻仰。</p>
+    </div>
+
+    <div class="section-rule"><span class="label">— 看 點 ／ HIGHLIGHTS —</span><span class="line"></span></div>
+    <div class="bullets">
+      <div class="b"><span class="n">01</span><span class="t"><b>釋迦如來像</b><span>新羅雕塑藝術巔峰．面朝東海</span></span></div>
+      <div class="b"><span class="n">02</span><span class="t"><b>主室穹頂結構</b><span>360 塊花崗岩拱頂．千年不塌的工藝</span></span></div>
+      <div class="b"><span class="n">03</span><span class="t"><b>吐含山步道</b><span>沿途森林浴．日落絕景</span></span></div>
+    </div>
+
+    <div class="info-card">
+      <div class="meta">
+        <b>石窟庵 ／ INFO</b>
+        <div class="row"><span class="k">時間</span>09:00 – 17:30　·　₩ 6,000</div>
+        <div class="row"><span class="k">交通</span>佛國寺停車場 12 號公車</div>
+        <div class="row"><span class="k">提醒</span>洞內禁拍照</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-num">— 23 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 24 — 退稅攻略 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">DAY 5 · TAX REFUND</span>
+  <span class="page-tag">退稅攻略</span>
+  <div class="section-title">
+    <div class="l"><div class="e">TAX REFUND</div><div class="b">退 稅 攻 略</div></div>
+    <div class="r">GIMHAE AIRPORT<br>2 F → 3 F</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:4mm">
+    <div style="overflow:hidden;border:1px solid var(--line)">
+      <img src="images/金海機場Gate4.jpg" alt="Gate 4" style="width:100%;height:65mm;object-fit:cover;display:block">
+      <div style="background:#fff;padding:2mm;font-size:9px;color:var(--mute);letter-spacing:2px;font-family:'Klee One',serif">STEP 1 ／ 金 海 機 場 GATE 4</div>
+    </div>
+    <div style="overflow:hidden;border:1px solid var(--line)">
+      <img src="images/退稅NICE.jpg" alt="NICE TAX FREE" style="width:100%;height:65mm;object-fit:cover;display:block">
+      <div style="background:#fff;padding:2mm;font-size:9px;color:var(--mute);letter-spacing:2px;font-family:'Klee One',serif">STEP 5 ／ NICE TAX FREE 領現金</div>
+    </div>
+  </div>
+
+  <div class="section-rule"><span class="label">— S T E P S —</span><span class="line"></span></div>
+  <div class="bullets">
+    <div class="b"><span class="n">01</span><span class="t"><b>到 2 樓 Gate 4（C 區後方）</b><span>自助退稅機排隊．另一人到 Check-in 劃位</span></span></div>
+    <div class="b"><span class="n">02</span><span class="t"><b>自助機台登錄完成</b><span>持護照 + 退稅單到旁邊櫃台給海關檢查</span></span></div>
+    <div class="b"><span class="n">03</span><span class="t"><b>海關確認無問題</b><span>無須人工檢驗免稅商品．可直接行李託運</span></span></div>
+    <div class="b"><span class="n">04</span><span class="t"><b>上 3 樓登機過安檢</b><span>到候機室 Gate 4 排隊領退稅款項</span></span></div>
+    <div class="b"><span class="n">05</span><span class="t"><b>領現金 ／ NICE TAX FREE</b><span>可領韓元或美元．護照 + 退稅單交給服務人員</span></span></div>
+  </div>
+
+  <div class="note">
+    <b>⚠ 重要提醒</b>　<u>必須先入境才能退稅</u>！退稅營業時間到 <b>21:00</b>．免稅商店到 21:30。我們 IT607 20:45 起飛，<u>提前 2 小時抵達機場</u>剛好。
+  </div>
+
+  <div class="page-num">— 24 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 25 — 美食總覽 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">FOOD MAP</span>
+  <span class="page-tag">美食總覽</span>
+  <div class="section-title">
+    <div class="l"><div class="e">FOOD MAP</div><div class="b">釜山 ㆍ 慶州 美食</div></div>
+    <div class="r">全 行 程<br>必 吃 整 理</div>
+  </div>
+
+  <div style="margin-top:4mm">
+    <div class="food-row">
+      <div>
+        <div class="name">秀英本家 ／ 松亭 3 代 豬肉湯飯</div>
+        <div class="kr">돼지국밥 · 西面 24hr</div>
+        <div class="desc">奶白湯頭、薄切豬肉、自調蝦醬．釜山的靈魂湯飯。</div>
+        <div class="meta">DAY 1 · 西面 · ₩ 9,000</div>
+      </div>
+      <div class="qr-box"><span class="pill">湯飯</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">깡돼후 酥炸豬排 ／ 양산집 血腸湯</div>
+        <div class="kr">깡통시장 · 富平罐頭市場</div>
+        <div class="desc">炸到金黃的豬排與深夜限定血腸湯，配韓國燒酒最對味。</div>
+        <div class="meta">DAY 2 · 南浦 · 12:00–22:30</div>
+      </div>
+      <div class="qr-box"><span class="pill">市場</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">帝王蟹</div>
+        <div class="kr">킹크랩 · 札嘎其新東亞市場 85/87 號</div>
+        <div class="desc">秤重現殺，可選清蒸／泡飯／炒蛋黃醬．季節限定。</div>
+        <div class="meta">DAY 2 · 札嘎其 · ₩ 100,000+</div>
+      </div>
+      <div class="qr-box"><span class="pill">海鮮</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">佳宴長海帶湯專門店</div>
+        <div class="kr">미역국 · 松亭區早餐</div>
+        <div class="desc">韓式生日當天必喝．清爽鮮甜．韓國最樸實的滋補早餐。</div>
+        <div class="meta">DAY 3 · 松亭 · 早餐</div>
+      </div>
+      <div class="qr-box"><span class="pill">早餐</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">도깨비방앗간 한옥카페</div>
+        <div class="kr">海東龍宮寺店．漂亮冰店</div>
+        <div class="desc">韓屋改建．抹茶／芒果冰漂亮到不忍動筷．龍宮寺旁順路。</div>
+        <div class="meta">DAY 3 · 海東龍宮寺旁</div>
+      </div>
+      <div class="qr-box"><span class="pill">咖啡</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">味贊王鹽烤肉 海雲台店</div>
+        <div class="kr">미찬왕소금구이 · 連鎖烤肉名店</div>
+        <div class="desc">厚切五花、岩鹽烤盤、招牌泡菜煎餅．深夜場最熱鬧。</div>
+        <div class="meta">DAY 3 · 海雲台 · 11:30–23:00</div>
+      </div>
+      <div class="qr-box"><span class="pill">烤肉</span></div>
+    </div>
+
+    <div class="food-row">
+      <div>
+        <div class="name">李豐女九老菜包飯 ／ 全州鄉村飯桌</div>
+        <div class="kr">쌈밥 · 韓定食</div>
+        <div class="desc">慶州菜包飯街最有名一家．烤魚＋烤肉＋十幾種小菜．份量超澎湃。</div>
+        <div class="meta">DAY 4／5 · 慶州 · 09:00–20:30</div>
+      </div>
+      <div class="qr-box"><span class="pill">韓定食</span></div>
+    </div>
+  </div>
+
+  <div class="page-num">— 25 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 26 — 韓文應急會話 -->
+<!-- ============================================== -->
+<article class="page">
+  <span class="brand">PHRASE BOOK</span>
+  <span class="page-tag">韓文應急</span>
+  <div class="section-title">
+    <div class="l"><div class="e">KOREAN PHRASES</div><div class="b">韓 文 應 急</div></div>
+    <div class="r">迷 路 不 慌<br>EMERGENCY</div>
+  </div>
+
+  <div style="margin-top:4mm">
+    <div class="food-row">
+      <div>
+        <div class="name">안녕하세요</div>
+        <div class="kr">an-nyeong-ha-se-yo</div>
+        <div class="desc"><b>您好</b>（萬用招呼語）</div>
+      </div>
+      <div class="qr-box"><span class="pill">招呼</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">감사합니다</div>
+        <div class="kr">gam-sa-ham-ni-da</div>
+        <div class="desc"><b>謝謝</b></div>
+      </div>
+      <div class="qr-box"><span class="pill">招呼</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">얼마예요?</div>
+        <div class="kr">eol-ma-ye-yo</div>
+        <div class="desc"><b>多少錢？</b>（市場必備）</div>
+      </div>
+      <div class="qr-box"><span class="pill">購物</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">깎아 주세요</div>
+        <div class="kr">kka-kka ju-se-yo</div>
+        <div class="desc"><b>請算便宜一點</b>（國際市場棉被殺價）</div>
+      </div>
+      <div class="qr-box"><span class="pill">殺價</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">이거 주세요</div>
+        <div class="kr">i-geo ju-se-yo</div>
+        <div class="desc"><b>我要這個</b>（指著菜單就行）</div>
+      </div>
+      <div class="qr-box"><span class="pill">點餐</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">화장실 어디예요?</div>
+        <div class="kr">hwa-jang-sil eo-di-ye-yo</div>
+        <div class="desc"><b>洗手間在哪裡？</b></div>
+      </div>
+      <div class="qr-box"><span class="pill">救急</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">계산해 주세요</div>
+        <div class="kr">gye-san-hae ju-se-yo</div>
+        <div class="desc"><b>結帳</b>（餐廳結帳通用）</div>
+      </div>
+      <div class="qr-box"><span class="pill">結帳</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">택시 불러 주세요</div>
+        <div class="kr">taek-si bul-leo ju-se-yo</div>
+        <div class="desc"><b>請幫我叫計程車</b></div>
+      </div>
+      <div class="qr-box"><span class="pill">交通</span></div>
+    </div>
+    <div class="food-row">
+      <div>
+        <div class="name">맛있어요!</div>
+        <div class="kr">ma-si-sseo-yo</div>
+        <div class="desc"><b>很好吃！</b>（老闆會超開心）</div>
+      </div>
+      <div class="qr-box"><span class="pill">情緒</span></div>
+    </div>
+  </div>
+
+  <div class="page-num">— 26 —</div>
+</article>
+
+<!-- ============================================== -->
+<!-- PAGE 27 — 封底 -->
+<!-- ============================================== -->
+<article class="page back-v2">
+  <!-- 邊框裝飾 -->
+  <div class="back-frame"></div>
+  <!-- 四角小星 -->
+  <span class="back-corner tl">✦</span>
+  <span class="back-corner tr">✦</span>
+  <span class="back-corner bl">✦</span>
+  <span class="back-corner br">✦</span>
+
+
+  <!-- 主視覺 -->
+  <div class="back-hero">
+    <div class="back-title-cn">釜　山</div>
+    <div class="back-x">×</div>
+    <div class="back-title-cn">慶　州</div>
+  </div>
+
+  <!-- 韓文諺語 -->
+  <div style="margin-top:8mm;text-align:center;z-index:2">
+    <div style="font-family:'Noto Serif TC',serif;font-size:15px;letter-spacing:.3em;color:var(--ink)">금강산도　식후경</div>
+    <div style="font-family:'Klee One',serif;font-size:9.5px;letter-spacing:.25em;color:var(--mute);margin-top:2.5mm">即 使 是 金 剛 山　也 要 先 吃 飽 再 看</div>
+  </div>
+
+  <!-- 朱印章 + 日期 -->
+  <div class="back-seal-wrap">
+    <div class="back-seal-round">
+      <div class="bs-top">旅</div>
+      <div class="bs-mid">行<br>記</div>
+      <div class="bs-bottom">2026<br>06.09—13</div>
+    </div>
+  </div>
+
+  <!-- 道別 -->
+  <div class="back-farewell">
+    <div class="bf-kr">또　만　나　요</div>
+    <div class="bf-en">— SEE YOU AGAIN, BUSAN —</div>
+  </div>
+
+  <!-- 底部 credit -->
+  <div class="back-credit">
+    A 5　T R A V E L　B O O K　／　M a d e　f o r　T i n g
+  </div>
+</article>
+
+</div>
+
+</body>
+</html>
